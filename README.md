@@ -95,3 +95,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-hospitality-workflow-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-hospitality-workflow-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-hospitality-workflow-engine/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Hospitality Workflow Engine
+
+**About 🧭:** ECO-SYS Hospitality project focused on workflow 🔁 orchestration, maintained in a dedicated repository.
+
+⚙️ **Website:** [https://simoouahbighalinoa.github.io/eco-hospitality-workflow-engine/](https://simoouahbighalinoa.github.io/eco-hospitality-workflow-engine/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍄
+
+🦉 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
